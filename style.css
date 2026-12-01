@@ -1,0 +1,27 @@
+body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+       line-height: 1.6; color: #1d1d1f; background: #fbf8ef; margin: 0;
+       background-image: linear-gradient(rgba(118,158,205,.18) 1px, transparent 1px),
+                         linear-gradient(90deg, rgba(118,158,205,.18) 1px, transparent 1px);
+       background-size: 20px 20px; }
+main { max-width: 720px; margin: 0 auto; padding: 32px 22px 64px; background: rgba(251,248,239,.92); }
+h1 { font-size: 1.9rem; margin-bottom: 0.2em; }
+h2 { font-size: 1.25rem; margin-top: 2em; }
+h3 { font-size: 1.05rem; margin-bottom: 0.2em; }
+h3 + p { margin-top: 0.2em; }
+.stand, .einleitung { color: #6e6e73; margin-top: 0; }
+a { color: #b3262a; }
+html { scroll-behavior: smooth; }
+h3, .fragen { scroll-margin-top: 16px; }
+.fragen { padding-left: 1.2em; }
+.fragen li { margin: 0.25em 0; }
+.nach-oben { font-size: 0.9rem; margin-top: 0.4em; }
+.nach-oben a { text-decoration: none; }
+table { border-collapse: collapse; margin: 0.5em 0; }
+td, th { border: 1px solid #c9c4b5; padding: 4px 10px; text-align: left; }
+@media (prefers-color-scheme: dark) {
+  body { color: #f5f5f7; background: #1c1c1e; background-image: none; }
+  main { background: transparent; }
+  .stand, .einleitung { color: #a1a1a6; }
+  a { color: #ff8a8e; }
+  td, th { border-color: #48484a; }
+}
